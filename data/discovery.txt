@@ -118,7 +118,7 @@ CDAQTTNSA                    Total number of transactions acquired in Australia 
 CDAQTTVSA                     Total value of transactions acquired in Australia  $ million   Monthly
 ====================================================================================================
 d3 D3 Monetary Aggregates | ok: True 
-rows 807  1959-07 .. 2026-09
+rows 808  1959-07 .. 2026-10
                                                   Title      Units Frequency
 series_id                                                                   
 DMACN                                          Currency  $ billion   Monthly
